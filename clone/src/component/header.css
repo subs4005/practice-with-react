@@ -1,0 +1,65 @@
+.header {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  background-color: #131921;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.Logo {
+  width: 100px;
+  object-fit: contain;
+  margin: 0 20px;
+  border-radius: 10px;
+  /* margin-top: 18px; */
+}
+.header_Search {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  border-radius: 24px;
+}
+.header .searchInput {
+  height: 12px;
+  padding: 10px;
+  border: none;
+  width: 100%;
+}
+.search_Icon {
+  font-size: 22px !important;
+  padding: 5px;
+
+  background-color: #cd9042;
+}
+.optionOne {
+  font-size: 10px;
+  color: white;
+}
+.optionTwo {
+  font-size: 13px;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+}
+.basket {
+  display: flex;
+  align-items: center;
+  color: white;
+}
+.BasketCount {
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.header_nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.header_option {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+  margin-right: 1px;
+  color: #fff;
+}
